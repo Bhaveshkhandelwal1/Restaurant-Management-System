@@ -1,0 +1,11 @@
+
+> frontend-admin@0.0.0 dev
+> vite
+
+
+  VITE v7.2.4  ready in 806 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: use --host to expose
+11:12:31 AM [vite] (client) hmr update /src/pages/TablesPage.jsx
+11:13:30 AM [vite] (client) hmr update /src/pages/TablesPage.jsx

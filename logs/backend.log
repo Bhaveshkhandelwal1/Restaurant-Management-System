@@ -1,0 +1,360 @@
+
+> backend@1.0.0 dev
+> nodemon src/server.js
+
+[33m[nodemon] 3.1.11[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.2.3] injecting env (14) from ../config/.env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+Backend listening on port 4000
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.2.3] injecting env (14) from ../config/.env -- tip: ⚙️  override existing env vars with { override: true }
+Backend listening on port 4000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.2.3] injecting env (14) from ../config/.env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.2.3] injecting env (14) from ../config/.env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+Backend listening on port 4000
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/mssql/lib/tedious/connection-pool.js:85:17
+    at Connection.onConnect (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:874:9)
+    at Object.onceWrapper (node:events:623:26)
+    at Connection.emit (node:events:508:28)
+    at Connection.emit (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1009:18)
+    at /Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:892:14
+    at process.processTicksAndRejections (node:internal/process/task_queues:84:11) {
+  code: 'ESOCKET',
+  originalError: ConnectionError: Failed to connect to localhost:1433 - Could not connect (sequence)
+      at Connection.wrapSocketError (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1390:14)
+      at Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1062:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+    code: 'ESOCKET',
+    [cause]: AggregateError: Could not connect (sequence)
+        at connectInSequence (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connector.js:108:9)
+        at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+        at async Connection.connectOnPort (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1245:18)
+        at async Connection.initialiseConnection (/Users/yash/RESTAURANT MANAGEMENT SYSTEM/backend/node_modules/tedious/lib/connection.js:1059:18) {
+      [errors]: [Array]
+    }
+  }
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.2.3] injecting env (14) from ../config/.env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+Backend listening on port 4000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.2.3] injecting env (14) from ../config/.env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+Backend listening on port 4000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.2.3] injecting env (14) from ../config/.env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+Backend listening on port 4000
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
